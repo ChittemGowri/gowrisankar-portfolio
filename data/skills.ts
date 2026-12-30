@@ -23,28 +23,9 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Machine Learning", level: "Good" },
       { name: "Data Preprocessing", level: "Good" },
-      { name: "Model Evaluation", level: "Basic" },
       { name: "NLP / TF-IDF", level: "Basic" },
       { name: "XGBoost", level: "Basic" },
-      { name: "SHAP Explainability", level: "Basic" }
-    ]
-  },
-  {
-    name: "Computer Vision",
-    skills: [
-      { name: "OpenCV", level: "Basic" },
-      { name: "MediaPipe", level: "Basic" },
-      { name: "CNN Basics", level: "Basic" }
-    ]
-  },
-  {
-    name: "Generative AI & NLP",
-    skills: [
-      { name: "LangChain", level: "Basic" },
-      { name: "FAISS", level: "Basic" },
-      { name: "OpenAI API", level: "Basic" },
-      { name: "RAG Architecture", level: "Basic" }
-    ]
+     ]
   },
   {
     name: "Tools & Platforms",
@@ -60,7 +41,6 @@ export const skillCategories: SkillCategory[] = [
 export const currentlyLearning = [
   "Machine Learning",
   "Deep Learning",
-  "Data Science",
   "Python Libraries",
   "AI Concepts"
 ];
